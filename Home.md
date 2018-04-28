@@ -6,4 +6,3 @@ this library provide activity for camera processing:
 ![this is a picture from media sample](https://github.com/zhangliangbo/MediaSample/blob/master/wiki/picture.png)
 3. record video
 ![long press for recording video](https://github.com/zhangliangbo/MediaSample/blob/master/wiki/video.png)
-![Watch the video](https://github.com/zhangliangbo/MediaSample/blob/master/wiki/record.mp4)
