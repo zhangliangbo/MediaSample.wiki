@@ -1,6 +1,5 @@
 # Welcome to the MediaSample wiki!
 this library provide activity for camera processing, if the api>=21, using the **camera2 api**;  
-
 if the api<21, using the **camera1 api**。
 ### 1. preview
 
